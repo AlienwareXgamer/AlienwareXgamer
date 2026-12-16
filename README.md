@@ -2,11 +2,7 @@
 <!--                              HERO BANNER                                -->
 <!-- ======================================================================= -->
 <div align="center">
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112B30,100:1A4B52&height=210&section=header&text=EXTORZYON&fontSize=72&fontColor=7ED9CC&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%E2%80%A2%20Systems%20%26%20Network%20Engineer&descSize=16&descColor=C9D1D9&descAlignY=58"
-    alt="EXTORZYON Banner"
-  />
+  <img width="100%" src="./assets/banner.svg" alt="EXTORZYON Banner" />
 
   <img
     src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1200&color=7ED9CC&center=true&vCenter=true&width=720&height=38&lines=Engineering+full-stack+platforms+%26+low-level+Rust+systems.;Designing+defense-in-depth+enterprise+apps+%26+networks.;From+bare-metal+telemetry+to+polished+user+interfaces."
@@ -23,7 +19,7 @@
     <a href="https://linkedin.com/in/your-handle">
       <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=7ED9CC" alt="LinkedIn" />
     </a>
-    <a href="mailto:your-email@example.com">
+    <a href="mailto:francisallen148@gmail.com">
       <img src="https://img.shields.io/badge/Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=7ED9CC" alt="Email" />
     </a>
   </p>
@@ -36,15 +32,15 @@
   <table>
     <tr>
       <td align="center" width="33%">
-        <b>Full-Stack & Mobile</b><br />
+        <b>Full-Stack &amp; Mobile</b><br />
         <sub>Scalable web platforms, local-first PWAs, and cross-platform apps built with Next.js, React, Vue, and Flutter.</sub>
       </td>
       <td align="center" width="33%">
-        <b>Systems & Native Desktop</b><br />
+        <b>Systems &amp; Native Desktop</b><br />
         <sub>Low-overhead Rust services, Tauri v2 consoles, Win32 hardware telemetry, and real-time audio DSP pipelines.</sub>
       </td>
       <td align="center" width="33%">
-        <b>Infrastructure & Security</b><br />
+        <b>Infrastructure &amp; Security</b><br />
         <sub>Enterprise LAN switching, hybrid Wi-Fi 7/6 mesh topology, Layer-7 hardening, and privacy-by-design compliance.</sub>
       </td>
     </tr>
@@ -79,8 +75,8 @@
         <p><code>Next.js</code> <code>Supabase</code> <code>MySQL</code> <code>Drizzle ORM</code> <code>Tauri</code></p>
       </td>
       <td width="50%" valign="top">
-        <h3>Enterprise LAN & Wi-Fi 7 Mesh Overhaul</h3>
-        <p>Stability-first network infrastructure redesign spanning 1 core router, 5 Gigabit switches, 9 TP-Link Wi-Fi 7/6 mesh nodes, and 40+ managed desktop workstations.</p>
+        <h3>Enterprise LAN &amp; Wi-Fi 7 Mesh Overhaul</h3>
+        <p>Stability-first network infrastructure redesign spanning structured LAN cabling, Gigabit switching, Wi-Fi 7/6 mesh coverage, and hardened endpoint traffic flow.</p>
         <p><code>Gigabit LAN</code> <code>Wi-Fi 7 Mesh</code> <code>Subnetting</code> <code>Windows Admin</code></p>
       </td>
     </tr>
@@ -108,7 +104,7 @@
 
 <div align="center">
   <details>
-    <summary><b>View Complete Tech Matrix (All 40 Languages, Frameworks, Databases & Tools)</b></summary>
+    <summary><b>View Complete Tech Matrix (All 40 Languages, Frameworks, Databases &amp; Tools)</b></summary>
     <br />
     <table>
       <tr>
@@ -127,7 +123,7 @@
           </p>
         </td>
         <td align="center" width="50%">
-          <h4>Frameworks & Libraries</h4>
+          <h4>Frameworks &amp; Libraries</h4>
           <p>
             <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=7ED9CC" alt="Next.js" />
             <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=7ED9CC" alt="React" />
@@ -147,7 +143,7 @@
       </tr>
       <tr>
         <td align="center" width="50%">
-          <h4>Databases & Data Platforms</h4>
+          <h4>Databases &amp; Data Platforms</h4>
           <p>
             <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=7ED9CC" alt="PostgreSQL" />
             <img src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=7ED9CC" alt="Supabase" />
@@ -159,7 +155,7 @@
           </p>
         </td>
         <td align="center" width="50%">
-          <h4>Cloud, DevOps & Design</h4>
+          <h4>Cloud, DevOps &amp; Design</h4>
           <p>
             <img src="https://img.shields.io/badge/Google_Cloud-161B22?style=flat-square&logo=googlecloud&logoColor=7ED9CC" alt="Google Cloud" />
             <img src="https://img.shields.io/badge/Azure-161B22?style=flat-square&logoColor=7ED9CC" alt="Microsoft Azure" />
@@ -189,7 +185,7 @@
 <div align="center">
   <img
     width="94%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=alienwarexgamer&bg_color=0D1117&color=7ED9CC&line=7ED9CC&point=E6EDF3&area=true&area_color=7ED9CC&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alienwarexgamer&bg_color=0D1117&color=7ED9CC&line=7ED9CC&point=E6EDF3&area=true&area_color=7ED9CC&hide_border=true"
     alt="Contribution Waveform"
   />
 </div>
@@ -226,9 +222,5 @@
 <!--                                 FOOTER                                  -->
 <!-- ======================================================================= -->
 <div align="center">
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1A4B52,50:112B30,100:0D1117&height=100&section=footer"
-    alt="Footer Wave"
-  />
+  <img width="100%" src="./assets/footer.svg" alt="EXTORZYON Footer" />
 </div>
