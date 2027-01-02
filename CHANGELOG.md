@@ -9,6 +9,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 - Pending LinkedIn profile handle update in `README.md`.
 
+## [2027-01-02]
+
+### Fixed
+- Replaced broken `github-readme-stats-sigma-five.vercel.app` URLs in `README.md` with `github-stats-extended.vercel.app` for the GitHub Stats and Top Languages cards.
+
 ## [2026-12-16]
 
 ### Added

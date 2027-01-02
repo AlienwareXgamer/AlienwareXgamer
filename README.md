@@ -194,13 +194,13 @@
 <div align="center">
   <img
     height="168"
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=alienwarexgamer&show_icons=true&bg_color=0D1117&border_color=1F2937&border_radius=10&title_color=7ED9CC&icon_color=7ED9CC&text_color=C9D1D9&ring_color=7ED9CC&v=2"
+    src="https://github-stats-extended.vercel.app/api?username=alienwarexgamer&show_icons=true&bg_color=0D1117&border_color=1F2937&border_radius=10&title_color=7ED9CC&icon_color=7ED9CC&text_color=C9D1D9&ring_color=7ED9CC&v=2"
     alt="GitHub Stats"
   />
   &nbsp;
   <img
     height="168"
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=alienwarexgamer&layout=compact&langs_count=8&bg_color=0D1117&border_color=1F2937&border_radius=10&title_color=7ED9CC&text_color=C9D1D9&v=2"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=alienwarexgamer&layout=compact&langs_count=8&bg_color=0D1117&border_color=1F2937&border_radius=10&title_color=7ED9CC&text_color=C9D1D9&v=2"
     alt="Top Languages"
   />
 </div>
