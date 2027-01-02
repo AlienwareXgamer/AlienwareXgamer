@@ -105,7 +105,7 @@
         </details>
       </td>
       <td width="50%" valign="top">
-        <h3><a href="https://github.com/AlienwareXgamer/ADDSS_ATTENDANCE_WEB_SYSTEM_PRODUCTION_BUILD">ADDSS QR Attendance PWA</a></h3>
+        <h3><a href="https://github.com/AlienwareXgamer/ADDSS_ATTENDANCE_WEB_SYSTEM_PRODUCTION_BUILD">ATTENDANCE SYSTEM</a></h3>
         <p><sub><code>Open Source</code> &nbsp;·&nbsp; <a href="https://github.com/AlienwareXgamer/ADDSS_ATTENDANCE_WEB_SYSTEM_PRODUCTION_BUILD">View Repository ↗</a></sub></p>
         <p>Serverless QR attendance system for the Ateneo de Davao Scholars Society on Google Apps Script, generating unique scholar QR codes and logging scans in real-time.</p>
         <p><code>PWA</code> <code>HTML5</code> <code>Google Apps Script</code> <code>Google Sheets</code></p>
@@ -267,24 +267,19 @@
 </div>
 
 <br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img width="100%" src="./assets/divider.svg" alt="" />
+  </picture>
+</div>
+
 <!-- ======================================================================= -->
 <!--                            GITHUB TELEMETRY                             -->
 <!-- ======================================================================= -->
 <h2 align="center">GitHub Telemetry</h2>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=alienwarexgamer&bg_color=0D1117&color=7ED9CC&line=7ED9CC&point=E6EDF3&area=true&area_color=7ED9CC&hide_border=true&v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=alienwarexgamer&bg_color=F6F8FA&color=0D7A6F&line=0D7A6F&point=0F172A&area=true&area_color=0D7A6F&hide_border=true&v=2" />
-    <img
-      width="94%"
-      src="https://github-readme-activity-graph.vercel.app/graph?username=alienwarexgamer&bg_color=0D1117&color=7ED9CC&line=7ED9CC&point=E6EDF3&area=true&area_color=7ED9CC&hide_border=true&v=2"
-      alt="Contribution Waveform"
-    />
-  </picture>
-</div>
-
-<br />
 
 <div align="center">
   <picture>
@@ -312,19 +307,6 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=alienwarexgamer&background=0D1117&border=1F2937&border_radius=10&stroke=1F2937&ring=7ED9CC&fire=7ED9CC&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=7ED9CC&sideLabels=8B949E&dates=6E7681&v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=alienwarexgamer&background=F6F8FA&border=D0D7DE&border_radius=10&stroke=D0D7DE&ring=0D7A6F&fire=0D7A6F&currStreakNum=24292F&sideNums=24292F&currStreakLabel=0D7A6F&sideLabels=57606A&dates=6E7781&v=2" />
-    <img
-      height="168"
-      src="https://streak-stats.demolab.com/?user=alienwarexgamer&background=0D1117&border=1F2937&border_radius=10&stroke=1F2937&ring=7ED9CC&fire=7ED9CC&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=7ED9CC&sideLabels=8B949E&dates=6E7681&v=2"
-      alt="GitHub Streak"
-    />
-  </picture>
-</div>
-<br />
-
-<div align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlienwareXgamer/AlienwareXgamer/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlienwareXgamer/AlienwareXgamer/output/github-contribution-grid-snake.svg" />
     <img width="94%" src="https://raw.githubusercontent.com/AlienwareXgamer/AlienwareXgamer/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
@@ -333,10 +315,48 @@
 
 <br />
 
+<div align="center">
+  <details>
+    <summary><b>View Extended Telemetry (Contribution Waveform &amp; Streak)</b></summary>
+    <br />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=alienwarexgamer&bg_color=0D1117&color=7ED9CC&line=7ED9CC&point=E6EDF3&area=true&area_color=7ED9CC&hide_border=true&v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=alienwarexgamer&bg_color=F6F8FA&color=0D7A6F&line=0D7A6F&point=0F172A&area=true&area_color=0D7A6F&hide_border=true&v=2" />
+      <img
+        width="94%"
+        src="https://github-readme-activity-graph.vercel.app/graph?username=alienwarexgamer&bg_color=0D1117&color=7ED9CC&line=7ED9CC&point=E6EDF3&area=true&area_color=7ED9CC&hide_border=true&v=2"
+        alt="Contribution Waveform"
+      />
+    </picture>
+    <br /><br />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=alienwarexgamer&background=0D1117&border=1F2937&border_radius=10&stroke=1F2937&ring=7ED9CC&fire=7ED9CC&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=7ED9CC&sideLabels=8B949E&dates=6E7681&v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=alienwarexgamer&background=F6F8FA&border=D0D7DE&border_radius=10&stroke=D0D7DE&ring=0D7A6F&fire=0D7A6F&currStreakNum=24292F&sideNums=24292F&currStreakLabel=0D7A6F&sideLabels=57606A&dates=6E7781&v=2" />
+      <img
+        height="168"
+        src="https://streak-stats.demolab.com/?user=alienwarexgamer&background=0D1117&border=1F2937&border_radius=10&stroke=1F2937&ring=7ED9CC&fire=7ED9CC&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=7ED9CC&sideLabels=8B949E&dates=6E7681&v=2"
+        alt="GitHub Streak"
+      />
+    </picture>
+  </details>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img width="100%" src="./assets/divider.svg" alt="" />
+  </picture>
+</div>
+
 <!-- ======================================================================= -->
 <!--                              LIVE ACTIVITY                              -->
 <!-- ======================================================================= -->
 <h2 align="center">Live Activity</h2>
+
+<div align="center">
 
 <!-- RECENT_ACTIVITY:START -->
 | Activity | Repository | Date |
@@ -350,7 +370,17 @@
 <sub>Last synced via GitHub Actions: 2027-01-02 08:06 UTC</sub>
 <!-- RECENT_ACTIVITY:END -->
 
+</div>
+
 <br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img width="100%" src="./assets/divider.svg" alt="" />
+  </picture>
+</div>
 
 <!-- ======================================================================= -->
 <!--                          INTERACTIVE GUESTBOOK                          -->
@@ -360,7 +390,11 @@
 <div align="center">
   <p><sub>Leave a message on my profile — click below, submit the pre-filled issue, and GitHub Actions will add it here automatically.</sub></p>
   <a href="https://github.com/AlienwareXgamer/AlienwareXgamer/issues/new?template=guestbook.md">
-    <img src="https://img.shields.io/badge/Sign_the_Guestbook-0D1117?style=for-the-badge&logo=github&logoColor=7ED9CC" alt="Sign the Guestbook" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Sign_the_Guestbook-0D1117?style=for-the-badge&logo=github&logoColor=7ED9CC" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Sign_the_Guestbook-E6F0F2?style=for-the-badge&logo=github&logoColor=0D7A6F" />
+      <img src="https://img.shields.io/badge/Sign_the_Guestbook-0D1117?style=for-the-badge&logo=github&logoColor=7ED9CC" alt="Sign the Guestbook" />
+    </picture>
   </a>
 </div>
 
