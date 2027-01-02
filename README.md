@@ -105,13 +105,13 @@
         </details>
       </td>
       <td width="50%" valign="top">
-        <h3><a href="https://github.com/AlienwareXgamer/ADDSS_ATTENDANCE_WEB_SYSTEM_PRODUCTION_BUILD">ATTENDANCE SYSTEM</a></h3>
-        <p><sub><code>Open Source</code> &nbsp;·&nbsp; <a href="https://github.com/AlienwareXgamer/ADDSS_ATTENDANCE_WEB_SYSTEM_PRODUCTION_BUILD">View Repository ↗</a></sub></p>
-        <p>Serverless QR attendance system for the Ateneo de Davao Scholars Society on Google Apps Script, generating unique scholar QR codes and logging scans in real-time.</p>
-        <p><code>PWA</code> <code>HTML5</code> <code>Google Apps Script</code> <code>Google Sheets</code></p>
+        <h3><a href="https://github.com/AlienwareXgamer/ATTENDANCE-SYSTEM">ATTENDANCE SYSTEM</a></h3>
+        <p><sub><code>Open Source</code> &nbsp;·&nbsp; <a href="https://github.com/AlienwareXgamer/ATTENDANCE-SYSTEM">View Repository ↗</a></sub></p>
+        <p>Full-scale, multi-organization QR attendance management web application for schools, universities, departments, and organizations with flexible profiles and versioned APIs.</p>
+        <p><code>Next.js 16</code> <code>TypeScript</code> <code>Drizzle ORM</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code></p>
         <details>
           <summary><sub>Architecture &amp; Highlights</sub></summary>
-          <sub>• Mobile-first PWA scanner with real-time Google Sheets sync.<br />• Zero-server deployment on Google Apps Script.<br />• Unique QR code generation &amp; scholar verification.</sub>
+          <sub>• Relational PostgreSQL schema with Drizzle ORM &amp; zero-setup PGlite dev.<br />• Versioned <code>/api/v1/*</code> REST API with Zod v4 validation &amp; Pino observability.<br />• Multi-stage Docker Compose stack (App + Postgres 16 + Redis 7) with Vitest CI.</sub>
         </details>
       </td>
     </tr>
@@ -367,7 +367,7 @@
 | Pushed 1 commit | [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) | 2026-12-17 |
 | Created branch `Project-Revival-Phase-4` | [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) | 2026-12-17 |
 
-<sub>Last synced via GitHub Actions: 2027-01-02 08:06 UTC</sub>
+<sub>Last synced via GitHub Actions: 2027-01-02 08:33 UTC</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 </div>

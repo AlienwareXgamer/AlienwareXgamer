@@ -25,6 +25,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Fixed CSS3 badge icon (`logo=css3` -> `logo=css`), footer SVG wave edge clipping (`M -40 24 ... T 1240 24`), and guestbook row preservation in `update-guestbook.mjs`.
 - Added `concurrency` + `git pull --rebase` in `update-profile.yml`, and extended `<picture>` dark/light theme support to all profile widgets.
 - Added personal "At a Glance" intro, commented out placeholder LinkedIn badge, added public flagship cards (`ugreen-custom-driver`, `ATTENDANCE SYSTEM`) with status tags, formatted Live Activity as a centered Markdown table, tucked Waveform/Streak into an Extended Telemetry `<details>` drawer, and added theme-aware SVG section dividers (`assets/divider.svg`, `assets/divider-light.svg`) + light-mode hero/guestbook badges.
+- Synced `ATTENDANCE SYSTEM` card URL, description, tech stack, and highlights with `AlienwareXgamer/ATTENDANCE-SYSTEM`.
 
 ## [2026-12-16]
 
