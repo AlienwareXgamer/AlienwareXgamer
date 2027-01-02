@@ -10,6 +10,10 @@ function capitalize(str) {
   return str ? str.charAt(0).toUpperCase() + str.slice(1) : '';
 }
 
+function escapeCell(str) {
+  return String(str ?? '').replace(/\|/g, '\\|');
+}
+
 function isBotNoise(event) {
   if (event.type === 'PushEvent' || event.type === 'CreateEvent') {
     const ref = event.payload?.ref ?? '';
@@ -32,28 +36,37 @@ function formatEvent(event) {
   const repoLink = `[${repo}](https://github.com/${repo})`;
   const date = (event.created_at ?? '').slice(0, 10);
 
+  let action;
   switch (event.type) {
     case 'PushEvent': {
       const count = event.payload?.size ?? event.payload?.commits?.length ?? 1;
       const unit = count === 1 ? 'commit' : 'commits';
-      return `- Pushed ${count} ${unit} to ${repoLink} (${date})`;
+      action = `Pushed ${count} ${unit}`;
+      break;
     }
     case 'CreateEvent': {
       const refType = event.payload?.ref_type ?? 'resource';
-      const ref = event.payload?.ref ? ` \`${event.payload.ref}\`` : '';
-      return `- Created ${refType}${ref} in ${repoLink} (${date})`;
+      const ref = event.payload?.ref ? ` \`${escapeCell(event.payload.ref)}\`` : '';
+      action = `Created ${refType}${ref}`;
+      break;
     }
     case 'PullRequestEvent':
-      return `- ${capitalize(event.payload?.action ?? 'updated')} PR #${event.payload?.number ?? ''} in ${repoLink} (${date})`;
+      action = `${capitalize(event.payload?.action ?? 'updated')} PR #${event.payload?.number ?? ''}`;
+      break;
     case 'IssuesEvent':
-      return `- ${capitalize(event.payload?.action ?? 'updated')} issue #${event.payload?.issue?.number ?? ''} in ${repoLink} (${date})`;
+      action = `${capitalize(event.payload?.action ?? 'updated')} issue #${event.payload?.issue?.number ?? ''}`;
+      break;
     case 'WatchEvent':
-      return `- Starred ${repoLink} (${date})`;
+      action = 'Starred repository';
+      break;
     case 'ForkEvent':
-      return `- Forked ${repoLink} (${date})`;
+      action = 'Forked repository';
+      break;
     default:
-      return `- ${event.type.replace(/Event$/, '')} on ${repoLink} (${date})`;
+      action = event.type.replace(/Event$/, '');
   }
+
+  return { action: escapeCell(action), repoLink, date };
 }
 
 async function main() {
@@ -74,11 +87,19 @@ async function main() {
   }
 
   const events = await res.json();
-  const lines = events.filter((e) => !isBotNoise(e)).slice(0, 5).map(formatEvent);
+  const rows = events
+    .filter((e) => !isBotNoise(e))
+    .slice(0, 5)
+    .map(formatEvent)
+    .map(({ action, repoLink, date }) => `| ${action} | ${repoLink} | ${date} |`);
+
   const syncedAt = new Date().toISOString().slice(0, 16).replace('T', ' ');
-  const block =
-    (lines.length > 0 ? lines.join('\n') : '- No recent public activity.') +
-    `\n\n<sub>Last synced via GitHub Actions: ${syncedAt} UTC</sub>`;
+  const table =
+    rows.length > 0
+      ? ['| Activity | Repository | Date |', '| :--- | :--- | :--- |', ...rows].join('\n')
+      : '| Activity | Repository | Date |\n| :--- | :--- | :--- |\n| No recent public activity | — | — |';
+
+  const block = `${table}\n\n<sub>Last synced via GitHub Actions: ${syncedAt} UTC</sub>`;
 
   const readme = fs.readFileSync(README_PATH, 'utf8');
   const startIdx = readme.indexOf(START_MARKER);

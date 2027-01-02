@@ -19,17 +19,38 @@
 
   <p>
     <a href="https://prado-francis-allen-portfolio.vercel.app">
-      <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=7ED9CC" alt="Portfolio" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=7ED9CC" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Portfolio-E6F0F2?style=for-the-badge&logo=vercel&logoColor=0D7A6F" />
+        <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=7ED9CC" alt="Portfolio" />
+      </picture>
     </a>
     <a href="https://github.com/alienwarexgamer">
-      <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=7ED9CC" alt="GitHub" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=7ED9CC" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub-E6F0F2?style=for-the-badge&logo=github&logoColor=0D7A6F" />
+        <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=7ED9CC" alt="GitHub" />
+      </picture>
     </a>
+    <!-- LinkedIn (uncomment once profile is ready):
     <a href="https://linkedin.com/in/your-handle">
       <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=7ED9CC" alt="LinkedIn" />
     </a>
+    -->
     <a href="mailto:francisallen148@gmail.com">
-      <img src="https://img.shields.io/badge/Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=7ED9CC" alt="Email" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=7ED9CC" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Contact-E6F0F2?style=for-the-badge&logo=gmail&logoColor=0D7A6F" />
+        <img src="https://img.shields.io/badge/Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=7ED9CC" alt="Email" />
+      </picture>
     </a>
+  </p>
+
+  <p>
+    <sub>
+      <b>Francis Allen Prado</b> (<code>EXTORZYON</code>) &nbsp;·&nbsp; Philippines (<code>UTC+8</code>)<br />
+      Building Windows 11 Rust audio/hardware tooling &amp; offline-resilient enterprise web platforms. Open to engineering roles &amp; collaborations.
+    </sub>
   </p>
 </div>
 
@@ -57,6 +78,14 @@
 
 <br />
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img width="100%" src="./assets/divider.svg" alt="" />
+  </picture>
+</div>
+
 <!-- ======================================================================= -->
 <!--                          FEATURED ENGINEERING                           -->
 <!-- ======================================================================= -->
@@ -66,7 +95,30 @@
   <table>
     <tr>
       <td width="50%" valign="top">
+        <h3><a href="https://github.com/AlienwareXgamer/ugreen-custom-driver">UGREEN Studio Max5s Custom Driver</a></h3>
+        <p><sub><code>Open Source</code> &nbsp;·&nbsp; <a href="https://github.com/AlienwareXgamer/ugreen-custom-driver">View Repository ↗</a></sub></p>
+        <p>Windows 11-accepted LDAC Audio Controller, real-time 16-band Parametric EQ EFX sAPO, Audio Overdrive, and native Rust Studio Console for UGREEN Studio Max5s (HP208).</p>
+        <p><code>Rust</code> <code>Win32 API</code> <code>DSP</code> <code>LDAC</code> <code>sAPO</code></p>
+        <details>
+          <summary><sub>Architecture &amp; Highlights</sub></summary>
+          <sub>• Real-time 16-band parametric EQ via Windows EFX sAPO.<br />• Native Rust studio console with low-overhead audio overdrive.<br />• Windows 11 LDAC Bluetooth audio controller integration.</sub>
+        </details>
+      </td>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/AlienwareXgamer/ADDSS_ATTENDANCE_WEB_SYSTEM_PRODUCTION_BUILD">ADDSS QR Attendance PWA</a></h3>
+        <p><sub><code>Open Source</code> &nbsp;·&nbsp; <a href="https://github.com/AlienwareXgamer/ADDSS_ATTENDANCE_WEB_SYSTEM_PRODUCTION_BUILD">View Repository ↗</a></sub></p>
+        <p>Serverless QR attendance system for the Ateneo de Davao Scholars Society on Google Apps Script, generating unique scholar QR codes and logging scans in real-time.</p>
+        <p><code>PWA</code> <code>HTML5</code> <code>Google Apps Script</code> <code>Google Sheets</code></p>
+        <details>
+          <summary><sub>Architecture &amp; Highlights</sub></summary>
+          <sub>• Mobile-first PWA scanner with real-time Google Sheets sync.<br />• Zero-server deployment on Google Apps Script.<br />• Unique QR code generation &amp; scholar verification.</sub>
+        </details>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
         <h3>ASUS TUF Application Optimizer</h3>
+        <p><sub><code>Private · Production</code></sub></p>
         <p>Split-privilege Windows 11 performance console featuring Vanguard-safe EMI/NVML/ATKACPI hardware telemetry, real-time Rust EFX sAPO audio EQ, and zero-WebView Match Mode.</p>
         <p><code>Rust</code> <code>Tauri v2</code> <code>Win32 API</code> <code>DSP</code> <code>React</code></p>
         <details>
@@ -76,6 +128,7 @@
       </td>
       <td width="50%" valign="top">
         <h3>Enterprise Biometric DTR Platform</h3>
+        <p><sub><code>Private · Production</code></sub></p>
         <p>Automated attendance and CS Form 48 reporting system integrating ZKTeco biometric terminals, defense-in-depth auth, and RA 10173 data privacy compliance for regional operations.</p>
         <p><code>Next.js</code> <code>SQL</code> <code>ZKTeco</code> <code>Tailwind CSS</code> <code>DevSecOps</code></p>
         <details>
@@ -87,6 +140,7 @@
     <tr>
       <td width="50%" valign="top">
         <h3>Local-First Hotel PMS</h3>
+        <p><sub><code>Private · Production</code></sub></p>
         <p>Offline-resilient property management system combining dual-ledger accounting, room overlap locking, and desktop hardware bridges for receipt printers and keycard encoders.</p>
         <p><code>Next.js</code> <code>Supabase</code> <code>MySQL</code> <code>Drizzle ORM</code> <code>Tauri</code></p>
         <details>
@@ -96,6 +150,7 @@
       </td>
       <td width="50%" valign="top">
         <h3>Enterprise LAN &amp; Wi-Fi 7 Mesh Overhaul</h3>
+        <p><sub><code>Infrastructure · Deployed</code></sub></p>
         <p>Stability-first network infrastructure redesign spanning structured LAN cabling, Gigabit switching, Wi-Fi 7/6 mesh coverage, and hardened endpoint traffic flow.</p>
         <p><code>Gigabit LAN</code> <code>Wi-Fi 7 Mesh</code> <code>Subnetting</code> <code>Windows Admin</code></p>
         <details>
@@ -108,6 +163,14 @@
 </div>
 
 <br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img width="100%" src="./assets/divider.svg" alt="" />
+  </picture>
+</div>
 
 <!-- ======================================================================= -->
 <!--                               TECH STACK                                -->
@@ -276,13 +339,15 @@
 <h2 align="center">Live Activity</h2>
 
 <!-- RECENT_ACTIVITY:START -->
-- Created branch `main` in [AlienwareXgamer/ugreen-custom-driver](https://github.com/AlienwareXgamer/ugreen-custom-driver) (2026-12-30)
-- Pushed 1 commit to [AlienwareXgamer/AlienwareXgamer](https://github.com/AlienwareXgamer/AlienwareXgamer) (2026-12-30)
-- Created branch `Project-Revival-Phase-2` in [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) (2026-12-17)
-- Pushed 1 commit to [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) (2026-12-17)
-- Created branch `Project-Revival-Phase-4` in [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) (2026-12-17)
+| Activity | Repository | Date |
+| :--- | :--- | :--- |
+| Created branch `main` | [AlienwareXgamer/ugreen-custom-driver](https://github.com/AlienwareXgamer/ugreen-custom-driver) | 2026-12-30 |
+| Pushed 1 commit | [AlienwareXgamer/AlienwareXgamer](https://github.com/AlienwareXgamer/AlienwareXgamer) | 2026-12-30 |
+| Created branch `Project-Revival-Phase-2` | [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) | 2026-12-17 |
+| Pushed 1 commit | [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) | 2026-12-17 |
+| Created branch `Project-Revival-Phase-4` | [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) | 2026-12-17 |
 
-<sub>Last synced via GitHub Actions: 2027-01-02 07:40 UTC</sub>
+<sub>Last synced via GitHub Actions: 2027-01-02 08:06 UTC</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 <br />
