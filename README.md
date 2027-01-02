@@ -8,10 +8,14 @@
     <img width="100%" src="./assets/banner.svg" alt="EXTORZYON Banner" />
   </picture>
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1200&color=7ED9CC&center=true&vCenter=true&width=720&height=38&lines=Engineering+full-stack+platforms+%26+low-level+Rust+systems.;Designing+defense-in-depth+enterprise+apps+%26+networks.;From+bare-metal+telemetry+to+polished+user+interfaces."
-    alt="Typing Tagline"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1200&color=7ED9CC&center=true&vCenter=true&width=720&height=38&lines=Engineering+full-stack+platforms+%26+low-level+Rust+systems.;Designing+defense-in-depth+enterprise+apps+%26+networks.;From+bare-metal+telemetry+to+polished+user+interfaces." />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1200&color=0D7A6F&center=true&vCenter=true&width=720&height=38&lines=Engineering+full-stack+platforms+%26+low-level+Rust+systems.;Designing+defense-in-depth+enterprise+apps+%26+networks.;From+bare-metal+telemetry+to+polished+user+interfaces." />
+    <img
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1200&color=7ED9CC&center=true&vCenter=true&width=720&height=38&lines=Engineering+full-stack+platforms+%26+low-level+Rust+systems.;Designing+defense-in-depth+enterprise+apps+%26+networks.;From+bare-metal+telemetry+to+polished+user+interfaces."
+      alt="Typing Tagline"
+    />
+  </picture>
 
   <p>
     <a href="https://prado-francis-allen-portfolio.vercel.app">
@@ -113,10 +117,14 @@
 <div align="center">
   <p><sub><b>Core Arsenal</b></sub></p>
   <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=rust,cpp,ts,js,dart,java,php,react,nextjs,vue,flutter,tailwind,django,laravel,postgres,mysql,mongodb,supabase,gcp,azure,firebase,docker,linux,git&perline=12&theme=dark"
-      alt="Core Tech Stack"
-    />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,cpp,ts,js,dart,java,php,react,nextjs,vue,flutter,tailwind,django,laravel,postgres,mysql,mongodb,supabase,gcp,azure,firebase,docker,linux,git&perline=12&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,cpp,ts,js,dart,java,php,react,nextjs,vue,flutter,tailwind,django,laravel,postgres,mysql,mongodb,supabase,gcp,azure,firebase,docker,linux,git&perline=12&theme=light" />
+      <img
+        src="https://skillicons.dev/icons?i=rust,cpp,ts,js,dart,java,php,react,nextjs,vue,flutter,tailwind,django,laravel,postgres,mysql,mongodb,supabase,gcp,azure,firebase,docker,linux,git&perline=12&theme=dark"
+        alt="Core Tech Stack"
+      />
+    </picture>
   </a>
 </div>
 
@@ -139,7 +147,7 @@
             <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=7ED9CC" alt="Java" />
             <img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=7ED9CC" alt="PHP" />
             <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=7ED9CC" alt="HTML5" />
-            <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=7ED9CC" alt="CSS3" />
+            <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=7ED9CC" alt="CSS3" />
           </p>
         </td>
         <td align="center" width="50%">
@@ -202,37 +210,53 @@
 <h2 align="center">GitHub Telemetry</h2>
 
 <div align="center">
-  <img
-    width="94%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=alienwarexgamer&bg_color=0D1117&color=7ED9CC&line=7ED9CC&point=E6EDF3&area=true&area_color=7ED9CC&hide_border=true&v=2"
-    alt="Contribution Waveform"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=alienwarexgamer&bg_color=0D1117&color=7ED9CC&line=7ED9CC&point=E6EDF3&area=true&area_color=7ED9CC&hide_border=true&v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=alienwarexgamer&bg_color=F6F8FA&color=0D7A6F&line=0D7A6F&point=0F172A&area=true&area_color=0D7A6F&hide_border=true&v=2" />
+    <img
+      width="94%"
+      src="https://github-readme-activity-graph.vercel.app/graph?username=alienwarexgamer&bg_color=0D1117&color=7ED9CC&line=7ED9CC&point=E6EDF3&area=true&area_color=7ED9CC&hide_border=true&v=2"
+      alt="Contribution Waveform"
+    />
+  </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <img
-    height="168"
-    src="https://github-stats-extended.vercel.app/api?username=alienwarexgamer&show_icons=true&bg_color=0D1117&border_color=1F2937&border_radius=10&title_color=7ED9CC&icon_color=7ED9CC&text_color=C9D1D9&ring_color=7ED9CC&v=2"
-    alt="GitHub Stats"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=alienwarexgamer&show_icons=true&bg_color=0D1117&border_color=1F2937&border_radius=10&title_color=7ED9CC&icon_color=7ED9CC&text_color=C9D1D9&ring_color=7ED9CC&v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=alienwarexgamer&show_icons=true&bg_color=F6F8FA&border_color=D0D7DE&border_radius=10&title_color=0D7A6F&icon_color=0D7A6F&text_color=24292F&ring_color=0D7A6F&v=2" />
+    <img
+      height="168"
+      src="https://github-stats-extended.vercel.app/api?username=alienwarexgamer&show_icons=true&bg_color=0D1117&border_color=1F2937&border_radius=10&title_color=7ED9CC&icon_color=7ED9CC&text_color=C9D1D9&ring_color=7ED9CC&v=2"
+      alt="GitHub Stats"
+    />
+  </picture>
   &nbsp;
-  <img
-    height="168"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=alienwarexgamer&layout=compact&langs_count=8&bg_color=0D1117&border_color=1F2937&border_radius=10&title_color=7ED9CC&text_color=C9D1D9&v=2"
-    alt="Top Languages"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=alienwarexgamer&layout=compact&langs_count=8&bg_color=0D1117&border_color=1F2937&border_radius=10&title_color=7ED9CC&text_color=C9D1D9&v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=alienwarexgamer&layout=compact&langs_count=8&bg_color=F6F8FA&border_color=D0D7DE&border_radius=10&title_color=0D7A6F&text_color=24292F&v=2" />
+    <img
+      height="168"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=alienwarexgamer&layout=compact&langs_count=8&bg_color=0D1117&border_color=1F2937&border_radius=10&title_color=7ED9CC&text_color=C9D1D9&v=2"
+      alt="Top Languages"
+    />
+  </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <img
-    height="168"
-    src="https://streak-stats.demolab.com/?user=alienwarexgamer&background=0D1117&border=1F2937&border_radius=10&stroke=1F2937&ring=7ED9CC&fire=7ED9CC&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=7ED9CC&sideLabels=8B949E&dates=6E7681&v=2"
-    alt="GitHub Streak"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=alienwarexgamer&background=0D1117&border=1F2937&border_radius=10&stroke=1F2937&ring=7ED9CC&fire=7ED9CC&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=7ED9CC&sideLabels=8B949E&dates=6E7681&v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=alienwarexgamer&background=F6F8FA&border=D0D7DE&border_radius=10&stroke=D0D7DE&ring=0D7A6F&fire=0D7A6F&currStreakNum=24292F&sideNums=24292F&currStreakLabel=0D7A6F&sideLabels=57606A&dates=6E7781&v=2" />
+    <img
+      height="168"
+      src="https://streak-stats.demolab.com/?user=alienwarexgamer&background=0D1117&border=1F2937&border_radius=10&stroke=1F2937&ring=7ED9CC&fire=7ED9CC&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=7ED9CC&sideLabels=8B949E&dates=6E7681&v=2"
+      alt="GitHub Streak"
+    />
+  </picture>
 </div>
 <br />
 
@@ -252,11 +276,13 @@
 <h2 align="center">Live Activity</h2>
 
 <!-- RECENT_ACTIVITY:START -->
-- Created branch in [AlienwareXgamer/ugreen-custom-driver](https://github.com/AlienwareXgamer/ugreen-custom-driver) (2026-12-30)
-- Pushed 1 commit(s) to [AlienwareXgamer/AlienwareXgamer](https://github.com/AlienwareXgamer/AlienwareXgamer) (2026-12-30)
-- Created branch in [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) (2026-12-17)
-- Pushed 1 commit(s) to [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) (2026-12-17)
-- Created branch in [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) (2026-12-17)
+- Created branch `main` in [AlienwareXgamer/ugreen-custom-driver](https://github.com/AlienwareXgamer/ugreen-custom-driver) (2026-12-30)
+- Pushed 1 commit to [AlienwareXgamer/AlienwareXgamer](https://github.com/AlienwareXgamer/AlienwareXgamer) (2026-12-30)
+- Created branch `Project-Revival-Phase-2` in [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) (2026-12-17)
+- Pushed 1 commit to [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) (2026-12-17)
+- Created branch `Project-Revival-Phase-4` in [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) (2026-12-17)
+
+<sub>Last synced via GitHub Actions: 2027-01-02 07:40 UTC</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 <br />
@@ -268,18 +294,22 @@
 
 <div align="center">
   <p><sub>Leave a message on my profile — click below, submit the pre-filled issue, and GitHub Actions will add it here automatically.</sub></p>
-  <a href="https://github.com/AlienwareXgamer/AlienwareXgamer/issues/new?title=guestbook%3A+Hello!&body=Leave+a+short+message+here+and+submit+the+issue+to+sign+my+README+guestbook!">
+  <a href="https://github.com/AlienwareXgamer/AlienwareXgamer/issues/new?template=guestbook.md">
     <img src="https://img.shields.io/badge/Sign_the_Guestbook-0D1117?style=for-the-badge&logo=github&logoColor=7ED9CC" alt="Sign the Guestbook" />
   </a>
 </div>
 
 <br />
 
+<div align="center">
+
 <!-- GUESTBOOK:START -->
 | Visitor | Message | Date |
 | :--- | :--- | :--- |
 | [@AlienwareXgamer](https://github.com/AlienwareXgamer) | Welcome to my profile! Feel free to sign the guestbook. | 2027-01-02 |
 <!-- GUESTBOOK:END -->
+
+</div>
 
 <br />
 

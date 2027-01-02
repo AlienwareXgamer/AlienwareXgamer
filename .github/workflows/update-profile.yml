@@ -35,6 +35,9 @@ jobs:
   update-activity:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
+    concurrency:
+      group: update-readme-main
+      cancel-in-progress: false
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -45,6 +48,8 @@ jobs:
           node-version: '20'
 
       - name: Update recent activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node .github/scripts/update-activity.mjs
 
       - name: Commit and push if changed
@@ -54,12 +59,16 @@ jobs:
           if [ -n "$(git status --porcelain README.md)" ]; then
             git add README.md
             git commit -m "chore(profile): update live activity feed"
+            git pull --rebase origin main
             git push
           fi
 
   sign-guestbook:
     if: github.event_name == 'issues' && startsWith(github.event.issue.title, 'guestbook:')
     runs-on: ubuntu-latest
+    concurrency:
+      group: update-readme-main
+      cancel-in-progress: false
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -72,23 +81,29 @@ jobs:
       - name: Update guestbook in README.md
         env:
           ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: node .github/scripts/update-guestbook.mjs
 
       - name: Commit and push guestbook entry
+        env:
+          ISSUE_USER: ${{ github.event.issue.user.login }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain README.md)" ]; then
             git add README.md
-            git commit -m "chore(guestbook): add entry from @${{ github.event.issue.user.login }}"
+            git commit -m "chore(guestbook): add entry from @$ISSUE_USER"
+            git pull --rebase origin main
             git push
           fi
 
       - name: Close guestbook issue
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
-          gh issue close "${{ github.event.issue.number }}" \
-            --comment "Thanks for signing the guestbook, @${{ github.event.issue.user.login }}! Your message has been added to the profile README."
+          gh issue close "$ISSUE_NUMBER" \
+            --comment "Thanks for signing the guestbook, @$ISSUE_USER! Your message has been added to the profile README."

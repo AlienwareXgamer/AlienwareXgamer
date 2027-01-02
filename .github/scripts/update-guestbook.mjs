@@ -8,8 +8,12 @@ const MAX_ENTRIES = 5;
 
 function sanitize(text) {
   return String(text ?? '')
+    .replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
     .replace(/<[^>]*>/g, '')
     .replace(/\|/g, '\\|')
+    .replace(/`/g, '\\`')
     .replace(/\s+/g, ' ')
     .trim()
     .slice(0, 120);
@@ -17,13 +21,14 @@ function sanitize(text) {
 
 function main() {
   const user = sanitize(process.env.ISSUE_USER || 'anonymous').replace(/^@/, '');
-  const body = sanitize(process.env.ISSUE_BODY || 'Signed the guestbook!');
-  const date = new Date().toISOString().slice(0, 10);
+  let body = sanitize(process.env.ISSUE_BODY || '');
+  const titleFallback = sanitize((process.env.ISSUE_TITLE || '').replace(/^guestbook:\s*/i, ''));
 
-  if (!body) {
-    console.log('Empty guestbook message; skipping.');
-    return;
+  if (!body || /^leave a short message here/i.test(body)) {
+    body = titleFallback || 'Signed the guestbook!';
   }
+
+  const date = new Date().toISOString().slice(0, 10);
 
   const readme = fs.readFileSync(README_PATH, 'utf8');
   const startIdx = readme.indexOf(START_MARKER);
@@ -37,7 +42,7 @@ function main() {
   const existingRows = existingBlock
     .split('\n')
     .map((line) => line.trim())
-    .filter((line) => line.startsWith('| @'));
+    .filter((line) => line.startsWith('| [@') || line.startsWith('| @'));
 
   const newRow = `| [@${user}](https://github.com/${user}) | ${body} | ${date} |`;
   const rows = [newRow, ...existingRows].slice(0, MAX_ENTRIES);

@@ -20,7 +20,7 @@
   </style>
   <g clip-path="url(#fClipLight)">
     <rect width="1200" height="72" rx="12" fill="#F6F8FA" stroke="#0D7A6F" stroke-opacity="0.2" stroke-width="1" />
-    <path class="f-wave" d="M 0 24 Q 300 6, 600 24 T 1200 24" fill="none" stroke="url(#fLineLight)" stroke-width="1.5" />
+    <path class="f-wave" d="M -40 24 Q 280 6, 600 24 T 1240 24" fill="none" stroke="url(#fLineLight)" stroke-width="1.5" />
     <text x="600" y="50" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#0D7A6F" opacity="0.9">
       EXTORZYON // ENGINEERED FOR STABILITY &amp; PRECISION
     </text>

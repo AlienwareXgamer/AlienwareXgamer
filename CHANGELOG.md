@@ -21,6 +21,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 - Replaced broken `github-readme-stats-sigma-five.vercel.app` URLs in `README.md` with `github-stats-extended.vercel.app` for the GitHub Stats and Top Languages cards.
+- Removed duplicated Live Activity and Interactive Guestbook sections in `README.md`.
+- Fixed CSS3 badge icon (`logo=css3` -> `logo=css`), footer SVG wave edge clipping (`M -40 24 ... T 1240 24`), and guestbook row preservation in `update-guestbook.mjs`.
+- Hardened guestbook sanitization, added `.github/ISSUE_TEMPLATE/guestbook.md`, added `concurrency` + `git pull --rebase` in `update-profile.yml`, and extended `<picture>` dark/light theme support to all profile widgets.
 
 ## [2026-12-16]
 

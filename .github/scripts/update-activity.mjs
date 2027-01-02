@@ -6,6 +6,27 @@ const README_PATH = path.resolve('README.md');
 const START_MARKER = '<!-- RECENT_ACTIVITY:START -->';
 const END_MARKER = '<!-- RECENT_ACTIVITY:END -->';
 
+function capitalize(str) {
+  return str ? str.charAt(0).toUpperCase() + str.slice(1) : '';
+}
+
+function isBotNoise(event) {
+  if (event.type === 'PushEvent' || event.type === 'CreateEvent') {
+    const ref = event.payload?.ref ?? '';
+    if (ref === 'output' || ref === 'refs/heads/output') return true;
+  }
+  if (event.type === 'PushEvent') {
+    const commits = event.payload?.commits ?? [];
+    if (
+      commits.length > 0 &&
+      commits.every((c) => /^chore\((profile|guestbook)\):/i.test(c.message ?? ''))
+    ) {
+      return true;
+    }
+  }
+  return false;
+}
+
 function formatEvent(event) {
   const repo = event.repo?.name ?? 'unknown/repo';
   const repoLink = `[${repo}](https://github.com/${repo})`;
@@ -14,14 +35,18 @@ function formatEvent(event) {
   switch (event.type) {
     case 'PushEvent': {
       const count = event.payload?.size ?? event.payload?.commits?.length ?? 1;
-      return `- Pushed ${count} commit(s) to ${repoLink} (${date})`;
+      const unit = count === 1 ? 'commit' : 'commits';
+      return `- Pushed ${count} ${unit} to ${repoLink} (${date})`;
     }
-    case 'CreateEvent':
-      return `- Created ${event.payload?.ref_type ?? 'resource'} in ${repoLink} (${date})`;
+    case 'CreateEvent': {
+      const refType = event.payload?.ref_type ?? 'resource';
+      const ref = event.payload?.ref ? ` \`${event.payload.ref}\`` : '';
+      return `- Created ${refType}${ref} in ${repoLink} (${date})`;
+    }
     case 'PullRequestEvent':
-      return `- ${event.payload?.action ?? 'Updated'} PR #${event.payload?.number ?? ''} in ${repoLink} (${date})`;
+      return `- ${capitalize(event.payload?.action ?? 'updated')} PR #${event.payload?.number ?? ''} in ${repoLink} (${date})`;
     case 'IssuesEvent':
-      return `- ${event.payload?.action ?? 'Updated'} issue #${event.payload?.issue?.number ?? ''} in ${repoLink} (${date})`;
+      return `- ${capitalize(event.payload?.action ?? 'updated')} issue #${event.payload?.issue?.number ?? ''} in ${repoLink} (${date})`;
     case 'WatchEvent':
       return `- Starred ${repoLink} (${date})`;
     case 'ForkEvent':
@@ -32,11 +57,16 @@ function formatEvent(event) {
 }
 
 async function main() {
-  const res = await fetch(`https://api.github.com/users/${USERNAME}/events/public?per_page=15`, {
-    headers: {
-      'Accept': 'application/vnd.github+json',
-      'User-Agent': `${USERNAME}-profile-updater`,
-    },
+  const headers = {
+    'Accept': 'application/vnd.github+json',
+    'User-Agent': `${USERNAME}-profile-updater`,
+  };
+  if (process.env.GITHUB_TOKEN) {
+    headers['Authorization'] = `Bearer ${process.env.GITHUB_TOKEN}`;
+  }
+
+  const res = await fetch(`https://api.github.com/users/${USERNAME}/events/public?per_page=30`, {
+    headers,
   });
 
   if (!res.ok) {
@@ -44,8 +74,11 @@ async function main() {
   }
 
   const events = await res.json();
-  const lines = events.slice(0, 5).map(formatEvent);
-  const block = lines.length > 0 ? lines.join('\n') : '- No recent public activity.';
+  const lines = events.filter((e) => !isBotNoise(e)).slice(0, 5).map(formatEvent);
+  const syncedAt = new Date().toISOString().slice(0, 16).replace('T', ' ');
+  const block =
+    (lines.length > 0 ? lines.join('\n') : '- No recent public activity.') +
+    `\n\n<sub>Last synced via GitHub Actions: ${syncedAt} UTC</sub>`;
 
   const readme = fs.readFileSync(README_PATH, 'utf8');
   const startIdx = readme.indexOf(START_MARKER);
