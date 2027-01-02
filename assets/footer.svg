@@ -2,13 +2,27 @@
   <defs>
     <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#7ED9CC" stop-opacity="0" />
-      <stop offset="50%" stop-color="#7ED9CC" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#7ED9CC" stop-opacity="0.65" />
       <stop offset="100%" stop-color="#7ED9CC" stop-opacity="0" />
     </linearGradient>
+    <clipPath id="fClip">
+      <rect width="1200" height="72" rx="12" />
+    </clipPath>
   </defs>
-  <rect width="1200" height="72" rx="12" fill="#0B0F17" stroke="#7ED9CC" stroke-opacity="0.16" stroke-width="1" />
-  <path d="M 40 24 Q 320 6, 600 24 T 1160 24" fill="none" stroke="url(#fLine)" stroke-width="1.5" />
-  <text x="600" y="50" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#7ED9CC" opacity="0.8">
-    EXTORZYON // ENGINEERED FOR STABILITY &amp; PRECISION
-  </text>
+  <style>
+    .f-wave {
+      animation: fDrift 7s ease-in-out infinite alternate;
+    }
+    @keyframes fDrift {
+      0% { transform: translateX(-24px); }
+      100% { transform: translateX(24px); }
+    }
+  </style>
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="72" rx="12" fill="#0B0F17" stroke="#7ED9CC" stroke-opacity="0.16" stroke-width="1" />
+    <path class="f-wave" d="M 0 24 Q 300 6, 600 24 T 1200 24" fill="none" stroke="url(#fLine)" stroke-width="1.5" />
+    <text x="600" y="50" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#7ED9CC" opacity="0.8">
+      EXTORZYON // ENGINEERED FOR STABILITY &amp; PRECISION
+    </text>
+  </g>
 </svg>

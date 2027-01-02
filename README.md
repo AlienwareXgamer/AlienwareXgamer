@@ -2,7 +2,11 @@
 <!--                              HERO BANNER                                -->
 <!-- ======================================================================= -->
 <div align="center">
-  <img width="100%" src="./assets/banner.svg" alt="EXTORZYON Banner" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img width="100%" src="./assets/banner.svg" alt="EXTORZYON Banner" />
+  </picture>
 
   <img
     src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1200&color=7ED9CC&center=true&vCenter=true&width=720&height=38&lines=Engineering+full-stack+platforms+%26+low-level+Rust+systems.;Designing+defense-in-depth+enterprise+apps+%26+networks.;From+bare-metal+telemetry+to+polished+user+interfaces."
@@ -61,11 +65,19 @@
         <h3>ASUS TUF Application Optimizer</h3>
         <p>Split-privilege Windows 11 performance console featuring Vanguard-safe EMI/NVML/ATKACPI hardware telemetry, real-time Rust EFX sAPO audio EQ, and zero-WebView Match Mode.</p>
         <p><code>Rust</code> <code>Tauri v2</code> <code>Win32 API</code> <code>DSP</code> <code>React</code></p>
+        <details>
+          <summary><sub>Architecture &amp; Highlights</sub></summary>
+          <sub>• Split-privilege IPC isolating kernel-safe telemetry from UI.<br />• Zero-WebView Match Mode for minimal RAM/CPU overhead.<br />• Custom Rust sAPO real-time audio EQ pipeline.</sub>
+        </details>
       </td>
       <td width="50%" valign="top">
         <h3>Enterprise Biometric DTR Platform</h3>
         <p>Automated attendance and CS Form 48 reporting system integrating ZKTeco biometric terminals, defense-in-depth auth, and RA 10173 data privacy compliance for regional operations.</p>
         <p><code>Next.js</code> <code>SQL</code> <code>ZKTeco</code> <code>Tailwind CSS</code> <code>DevSecOps</code></p>
+        <details>
+          <summary><sub>Architecture &amp; Highlights</sub></summary>
+          <sub>• Automated ZKTeco punch ingestion &amp; CS Form 48 PDF generation.<br />• Role-based access control with audit-logged endpoints.<br />• RA 10173 privacy-by-design data handling.</sub>
+        </details>
       </td>
     </tr>
     <tr>
@@ -73,11 +85,19 @@
         <h3>Local-First Hotel PMS</h3>
         <p>Offline-resilient property management system combining dual-ledger accounting, room overlap locking, and desktop hardware bridges for receipt printers and keycard encoders.</p>
         <p><code>Next.js</code> <code>Supabase</code> <code>MySQL</code> <code>Drizzle ORM</code> <code>Tauri</code></p>
+        <details>
+          <summary><sub>Architecture &amp; Highlights</sub></summary>
+          <sub>• Offline-first local ledger synced with Supabase.<br />• Transactional room-overlap locking.<br />• Tauri native bridge for ESC/POS printers &amp; keycard encoders.</sub>
+        </details>
       </td>
       <td width="50%" valign="top">
         <h3>Enterprise LAN &amp; Wi-Fi 7 Mesh Overhaul</h3>
         <p>Stability-first network infrastructure redesign spanning structured LAN cabling, Gigabit switching, Wi-Fi 7/6 mesh coverage, and hardened endpoint traffic flow.</p>
         <p><code>Gigabit LAN</code> <code>Wi-Fi 7 Mesh</code> <code>Subnetting</code> <code>Windows Admin</code></p>
+        <details>
+          <summary><sub>Architecture &amp; Highlights</sub></summary>
+          <sub>• Segmented VLANs/subnets for guest, staff, and IoT traffic.<br />• Hybrid Wi-Fi 7/6 backhaul for zero-deadzone roaming.<br />• Hardened endpoint DNS &amp; firewall policies.</sub>
+        </details>
       </td>
     </tr>
   </table>
@@ -216,9 +236,60 @@
 </div>
 <br />
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlienwareXgamer/AlienwareXgamer/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlienwareXgamer/AlienwareXgamer/output/github-contribution-grid-snake.svg" />
+    <img width="94%" src="https://raw.githubusercontent.com/AlienwareXgamer/AlienwareXgamer/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  </picture>
+</div>
+
+<br />
+
+<!-- ======================================================================= -->
+<!--                              LIVE ACTIVITY                              -->
+<!-- ======================================================================= -->
+<h2 align="center">Live Activity</h2>
+
+<!-- RECENT_ACTIVITY:START -->
+- Created branch in [AlienwareXgamer/ugreen-custom-driver](https://github.com/AlienwareXgamer/ugreen-custom-driver) (2026-12-30)
+- Pushed 1 commit(s) to [AlienwareXgamer/AlienwareXgamer](https://github.com/AlienwareXgamer/AlienwareXgamer) (2026-12-30)
+- Created branch in [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) (2026-12-17)
+- Pushed 1 commit(s) to [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) (2026-12-17)
+- Created branch in [AlienwareXgamer/dormitory-master](https://github.com/AlienwareXgamer/dormitory-master) (2026-12-17)
+<!-- RECENT_ACTIVITY:END -->
+
+<br />
+
+<!-- ======================================================================= -->
+<!--                          INTERACTIVE GUESTBOOK                          -->
+<!-- ======================================================================= -->
+<h2 align="center">Interactive Guestbook</h2>
+
+<div align="center">
+  <p><sub>Leave a message on my profile — click below, submit the pre-filled issue, and GitHub Actions will add it here automatically.</sub></p>
+  <a href="https://github.com/AlienwareXgamer/AlienwareXgamer/issues/new?title=guestbook%3A+Hello!&body=Leave+a+short+message+here+and+submit+the+issue+to+sign+my+README+guestbook!">
+    <img src="https://img.shields.io/badge/Sign_the_Guestbook-0D1117?style=for-the-badge&logo=github&logoColor=7ED9CC" alt="Sign the Guestbook" />
+  </a>
+</div>
+
+<br />
+
+<!-- GUESTBOOK:START -->
+| Visitor | Message | Date |
+| :--- | :--- | :--- |
+| [@AlienwareXgamer](https://github.com/AlienwareXgamer) | Welcome to my profile! Feel free to sign the guestbook. | 2027-01-02 |
+<!-- GUESTBOOK:END -->
+
+<br />
+
 <!-- ======================================================================= -->
 <!--                                 FOOTER                                  -->
 <!-- ======================================================================= -->
 <div align="center">
-  <img width="100%" src="./assets/footer.svg" alt="EXTORZYON Footer" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img width="100%" src="./assets/footer.svg" alt="EXTORZYON Footer" />
+  </picture>
 </div>

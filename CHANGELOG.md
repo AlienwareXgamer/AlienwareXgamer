@@ -11,6 +11,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [2027-01-02]
 
+### Added
+- Theme-aware `<picture>` dark/light SVG support (`assets/banner-light.svg`, `assets/footer-light.svg`) and subtle wave animation in `assets/footer.svg` and `assets/footer-light.svg`.
+- Collapsible `Architecture & Highlights` `<details>` drawers inside Featured Engineering project cards.
+- GitHub Actions workflow (`.github/workflows/update-profile.yml`) and Node.js scripts (`.github/scripts/update-activity.mjs`, `.github/scripts/update-guestbook.mjs`) for:
+  - Theme-aware contribution snake generation (`output` branch).
+  - Scheduled Live Activity feed updates in `README.md`.
+  - Issue-triggered Interactive Guestbook in `README.md`.
+
 ### Fixed
 - Replaced broken `github-readme-stats-sigma-five.vercel.app` URLs in `README.md` with `github-stats-extended.vercel.app` for the GitHub Stats and Top Languages cards.
 
